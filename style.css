@@ -1,0 +1,18 @@
+:root{--night:#111630;--dusk:#373864;--mauve:#81628b;--peach:#f8bb97;--cream:#fff2e5;--calm:#a3ded6;--light:#fbe2a4;--strong:#f09686}
+*{box-sizing:border-box}html{background:var(--night)}
+body{margin:0;min-height:100vh;color:var(--cream);background:linear-gradient(var(--night),var(--dusk) 60rem,var(--mauve));font:1.0625rem/1.6 system-ui,sans-serif;display:flex;flex-direction:column}
+header,main,footer{width:100%;max-width:46rem;margin:0 auto;padding:1.25rem}
+main{flex:1}header{display:flex;justify-content:space-between;align-items:center}
+h1,h2,.brand{font-family:ui-serif,"New York",Georgia,serif;font-weight:400;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);margin:1.5rem 0 1rem}h2{font-size:1.7rem;margin:3rem 0 1rem}h3{font-size:1.0625rem;margin:0}
+a{color:var(--cream);text-underline-offset:.2em;text-decoration-color:var(--peach)}a:focus-visible,input:focus-visible{outline:3px solid var(--peach);outline-offset:3px;border-radius:4px}
+.brand{font-size:1.5rem;text-decoration:none}.lead{font-size:1.2rem}.soft{opacity:.82}small,.small{font-size:.9rem}
+.line{display:block;width:100%;height:auto;margin:.75rem 0 .25rem}.line polyline{fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.l0{stroke:var(--calm)}.l1{stroke:var(--light)}.l2{stroke:var(--peach)}.l3{stroke:var(--strong)}
+.ends{display:flex;justify-content:space-between;font-size:.85rem;opacity:.8}
+.day{padding:1.25rem 0;border-top:1px solid #ffffff26}.day p{margin:.25rem 0}.day ul{margin:.5rem 0 0;padding-left:1.1rem}
+.list{list-style:none;margin:0;padding:0}.list li{border-top:1px solid #ffffff26}.list a{display:flex;justify-content:space-between;gap:1rem;padding:.8rem 0;text-decoration:none}.list a:hover span:first-child{text-decoration:underline}
+.list a span:last-child{text-align:right;opacity:.82}.list .stack{display:block}.list .stack span{display:block;text-align:left!important}.list .stack span:first-child{font-weight:600}
+input{width:100%;font:inherit;color:inherit;background:#ffffff1c;border:1px solid #ffffff40;border-radius:999px;padding:.8rem 1.3rem;margin:1rem 0}input::placeholder{color:#fff2e5b8}
+.app{margin:3rem 0 0;padding:1.5rem;border-radius:1.4rem;background:#ffffff17}.app h2{margin-top:0}.button{display:inline-block;background:var(--cream);color:var(--night);border-radius:999px;padding:.8rem 1.5rem;font-weight:600;text-decoration:none}
+footer{font-size:.9rem}footer nav{display:flex;flex-wrap:wrap;gap:1.5rem}

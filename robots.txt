@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://loutchau.github.io/evenair/sitemap.xml
