@@ -6,20 +6,27 @@ on:
 permissions: { contents: read }
 concurrency: { group: pages, cancel-in-progress: false }
 jobs:
-  # The generator is a Mac program. GitHub sometimes has no Mac free: the run then fails, the site stays as it was,
-  # and the next run catches up. Each run covers four days.
-  forecasts:
-    runs-on: macos-26
+  # The generator is a Mac program, and GitHub does not always have a Mac free: try an Intel one, then an Apple one.
+  # If both fail the site stays as it was, and the next run catches up. Each run covers four days.
+  intel:
+    runs-on: macos-15-intel
     timeout-minutes: 15
-    steps:
+    steps: &steps
       - uses: actions/checkout@v7
       # Exits with an error when too much weather is missing: nothing is published.
       - run: chmod +x planecalm-site && ./planecalm-site out --base "${{ vars.SITE_URL || 'https://loutchau.github.io/planecalm' }}" --contact "${{ vars.CONTACT || 'support@loutchau.dev' }}" ${APP:+--app "$APP"} && cp icon.png out/
         env: { APP: "${{ vars.APP_URL }}" }
       - uses: actions/upload-pages-artifact@v5
         with: { path: out }
+  apple:
+    needs: intel
+    if: always() && needs.intel.result != 'success'
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps: *steps
   publish:
-    needs: forecasts
+    needs: [intel, apple]
+    if: always() && (needs.intel.result == 'success' || needs.apple.result == 'success')
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions: { pages: write, id-token: write }
