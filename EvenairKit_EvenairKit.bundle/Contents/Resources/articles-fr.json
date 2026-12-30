@@ -1,0 +1,662 @@
+[
+ {
+  "id": "bumps",
+  "symbol": "wind",
+  "phases": [
+   "climb",
+   "cruise",
+   "descent"
+  ],
+  "title": "Les turbulences sont-elles dangereuses pour l'avion ?",
+  "short": "Non. L'avion est conçu pour bien plus que ce que tu ressentiras.",
+  "body": "Une turbulence, c'est de l'air qui se déplace à des vitesses différentes, comme un bateau qui passe de petites vagues. Tout avion de ligne doit supporter au moins deux fois et demie son poids sans dommage, et une fois et demie cette charge sans rompre. Des secousses qui semblent fortes n'ajoutent en général que quelques dixièmes. Le vrai risque concerne les passagers non attachés : garde ta ceinture bouclée, et tu as fait ta part.",
+  "keywords": [
+   "turbulence",
+   "turbulences",
+   "secousse",
+   "secousses",
+   "tremble",
+   "bouge",
+   "danger",
+   "dangereux",
+   "crash",
+   "tomber",
+   "sûr",
+   "peur"
+  ]
+ },
+ {
+  "id": "drop",
+  "symbol": "arrow.down.to.line",
+  "phases": [
+   "climb",
+   "cruise",
+   "descent"
+  ],
+  "title": "Pourquoi a-t-on l'impression de tomber ?",
+  "short": "Ton oreille interne exagère. Le vrai mouvement est souvent minime.",
+  "body": "Ton sens de l'équilibre réagit aux changements de vitesse, pas à la hauteur. Un petit creux peut ressembler à une longue chute, alors que l'avion n'a souvent bougé que de quelques mètres dans un ciel profond de plusieurs kilomètres. La portance ne s'arrête jamais : les ailes portent l'avion pendant toute la secousse.",
+  "keywords": [
+   "tomber",
+   "tombe",
+   "chute",
+   "chuter",
+   "ventre",
+   "estomac",
+   "descendre",
+   "trou",
+   "air",
+   "vide",
+   "altitude"
+  ]
+ },
+ {
+  "id": "wings",
+  "symbol": "airplane",
+  "phases": [
+   "takeoff",
+   "climb",
+   "cruise"
+  ],
+  "title": "Les ailes bougent. C'est normal ?",
+  "short": "Oui. Une aile souple est une aile solide.",
+  "body": "Les ailes sont faites pour plier, comme un arbre dans le vent. Ce mouvement absorbe les secousses et la cabine bouge moins. Avant de transporter des passagers, la structure d'un nouvel avion est chargée bien au-delà de ce qu'elle connaîtra en service.",
+  "keywords": [
+   "aile",
+   "ailes",
+   "plie",
+   "plier",
+   "bouge",
+   "bougent",
+   "casser",
+   "casse",
+   "flexible"
+  ]
+ },
+ {
+  "id": "takeoff-sounds",
+  "symbol": "speaker.wave.2",
+  "phases": [
+   "ground",
+   "takeoff"
+  ],
+  "title": "C'est quoi, tous ces bruits au décollage ?",
+  "short": "Un grondement, des coups sourds, un ronronnement : moteurs, roues et volets font leur travail.",
+  "body": "Les moteurs montent en régime et tu es poussé dans ton siège pendant environ une demi-minute. Juste après avoir quitté le sol, le coup sourd sous le plancher, ce sont les roues qui se replient. Le ronronnement, ce sont les volets qui rentrent dans les ailes. Tout cela arrive à chaque vol.",
+  "keywords": [
+   "bruit",
+   "bruits",
+   "son",
+   "sons",
+   "décollage",
+   "coup",
+   "claquement",
+   "grondement",
+   "roues",
+   "train",
+   "volets"
+  ]
+ },
+ {
+  "id": "quiet-engines",
+  "symbol": "speaker.slash",
+  "phases": [
+   "takeoff",
+   "climb"
+  ],
+  "title": "Les moteurs font moins de bruit d'un coup. Pourquoi ?",
+  "short": "C'est prévu. L'avion a besoin de moins de puissance une fois en montée.",
+  "body": "Une à deux minutes après le décollage, les pilotes réduisent volontairement la puissance. Cela ménage les moteurs et limite le bruit pour les riverains. Tu peux te sentir plus léger un instant, comme si l'on descendait. L'avion continue de monter.",
+  "keywords": [
+   "moteur",
+   "moteurs",
+   "silence",
+   "calme",
+   "arrêt",
+   "arrêté",
+   "coupé",
+   "puissance",
+   "réduit",
+   "ralentit",
+   "après",
+   "décollage"
+  ]
+ },
+ {
+  "id": "chimes",
+  "symbol": "bell",
+  "phases": [
+   "climb",
+   "cruise",
+   "descent"
+  ],
+  "title": "Que veut dire le « ding » ?",
+  "short": "C'est une sonnette, pas une alarme.",
+  "body": "Ces carillons préviennent l'équipage qu'un passager appelle, qu'un collègue veut parler ou que le voyant de ceinture a changé. Si l'équipage continue son travail, tu peux continuer le tien.",
+  "keywords": [
+   "ding",
+   "sonnerie",
+   "cloche",
+   "bip",
+   "alarme",
+   "signal",
+   "voyant",
+   "ceinture",
+   "carillon"
+  ]
+ },
+ {
+  "id": "landing-sounds",
+  "symbol": "airplane.arrival",
+  "phases": [
+   "descent",
+   "landed"
+  ],
+  "title": "Que vais-je entendre avant l'atterrissage ?",
+  "short": "Des ronronnements, un coup sourd, puis un grand souffle au sol. Tout est prévu.",
+  "body": "Les volets sortent avec un ronronnement. Les roues descendent avec un coup sourd et un bruit d'air. Après le toucher, des panneaux se lèvent sur les ailes et les moteurs grondent pour aider à ralentir. Un toucher ferme est souvent un bon toucher, surtout sur une piste mouillée.",
+  "keywords": [
+   "atterrissage",
+   "bruit",
+   "bruits",
+   "son",
+   "sons",
+   "toucher",
+   "dur",
+   "frein",
+   "freins",
+   "freinage",
+   "roues",
+   "train",
+   "volets",
+   "inverseurs"
+  ]
+ },
+ {
+  "id": "engine-out",
+  "symbol": "engine.combustion",
+  "phases": [],
+  "title": "Et si un moteur s'arrête ?",
+  "short": "L'avion continue de voler et se pose normalement avec l'autre.",
+  "body": "Tout avion de ligne à deux moteurs doit pouvoir décoller, monter et atterrir avec un seul. Les pilotes s'y entraînent régulièrement en simulateur. Même sans aucun moteur, un avion ne tombe pas : il plane, sur bien plus de cent kilomètres depuis l'altitude de croisière.",
+  "keywords": [
+   "moteur",
+   "moteurs",
+   "panne",
+   "arrêt",
+   "arrête",
+   "feu",
+   "planer",
+   "plane",
+   "sans",
+   "puissance",
+   "perdre"
+  ]
+ },
+ {
+  "id": "lightning",
+  "symbol": "cloud.bolt",
+  "phases": [],
+  "title": "Et si la foudre touche l'avion ?",
+  "short": "Elle glisse sur l'extérieur et repart. Tu es à l'abri à l'intérieur.",
+  "body": "Un avion de ligne est foudroyé de temps en temps au cours de sa vie, et il est conçu pour cela. Le courant suit la peau de l'avion et ressort, souvent par un bout d'aile ou la queue. Tu peux voir un flash et entendre un claquement. Les pilotes contournent aussi les orages grâce à un radar qui leur montre la pluie devant eux.",
+  "keywords": [
+   "foudre",
+   "éclair",
+   "orage",
+   "orages",
+   "tonnerre",
+   "foudroyé",
+   "électrique",
+   "pluie"
+  ]
+ },
+ {
+  "id": "go-around",
+  "symbol": "arrow.up.forward",
+  "phases": [
+   "descent"
+  ],
+  "title": "On atterrissait et on remonte !",
+  "short": "C'est une remise de gaz, une manœuvre normale et bien rodée.",
+  "body": "Si la piste n'est pas libre, si le vent tourne ou si l'approche n'est pas parfaite, les pilotes remontent et reviennent. Les moteurs deviennent bruyants et le nez se lève. C'est le choix prudent. Compte dix à vingt minutes de plus.",
+  "keywords": [
+   "remise",
+   "gaz",
+   "remonte",
+   "remonter",
+   "atterrissage",
+   "annulé",
+   "approche",
+   "tourne",
+   "encore"
+  ]
+ },
+ {
+  "id": "holding",
+  "symbol": "arrow.triangle.2.circlepath",
+  "phases": [
+   "cruise",
+   "descent"
+  ],
+  "title": "Pourquoi tourne-t-on en rond ?",
+  "short": "On attend notre tour pour atterrir.",
+  "body": "Les aéroports chargés font patienter les avions dans le ciel, chacun à sa hauteur. Les avions emportent du carburant en plus pour attendre et pour rejoindre un autre aéroport.",
+  "keywords": [
+   "rond",
+   "ronds",
+   "cercle",
+   "cercles",
+   "tourne",
+   "attendre",
+   "attente",
+   "carburant",
+   "essence"
+  ]
+ },
+ {
+  "id": "turns",
+  "symbol": "arrow.turn.up.right",
+  "phases": [
+   "takeoff",
+   "climb",
+   "descent"
+  ],
+  "title": "L'avion penche beaucoup. Peut-il se retourner ?",
+  "short": "Non. Les virages sont doux et très loin des limites.",
+  "body": "Un avion penche pour tourner, comme un vélo. Un virage normal reste autour de 25 degrés, même si la vue par le hublot donne l'impression du contraire. Les pilotes et les automatismes tiennent cet angle avec précision.",
+  "keywords": [
+   "penche",
+   "pencher",
+   "incline",
+   "virage",
+   "tourner",
+   "retourner",
+   "renverser",
+   "côté"
+  ]
+ },
+ {
+  "id": "mist",
+  "symbol": "humidity",
+  "phases": [
+   "ground",
+   "takeoff",
+   "descent"
+  ],
+  "title": "De la vapeur blanche sort des aérations",
+  "short": "C'est de la vapeur d'eau, comme ton souffle par temps froid.",
+  "body": "Quand l'air frais et sec des aérations rencontre l'air chaud et humide de la cabine, de fines gouttelettes se forment. Cela ressemble à de la fumée, mais sans odeur, et disparaît en quelques minutes.",
+  "keywords": [
+   "vapeur",
+   "fumée",
+   "brouillard",
+   "blanc",
+   "blanche",
+   "aération",
+   "odeur"
+  ]
+ },
+ {
+  "id": "ears",
+  "symbol": "ear",
+  "phases": [
+   "climb",
+   "descent"
+  ],
+  "title": "J'ai mal aux oreilles ou elles sont bouchées",
+  "short": "Avale, bâille ou bois une gorgée. C'est juste la pression.",
+  "body": "La pression de la cabine change lentement en montée et en descente. Avaler ou bâiller permet aux oreilles de suivre. Tu peux aussi te pincer le nez, fermer la bouche et souffler très doucement. Commence dès le début de la descente, et évite de dormir à ce moment-là si tes oreilles sont sensibles.",
+  "keywords": [
+   "oreille",
+   "oreilles",
+   "mal",
+   "douleur",
+   "bouché",
+   "bouchées",
+   "pression",
+   "sourd"
+  ]
+ },
+ {
+  "id": "lights-off",
+  "symbol": "moon",
+  "phases": [
+   "ground",
+   "takeoff",
+   "descent"
+  ],
+  "title": "Pourquoi les lumières s'éteignent-elles ?",
+  "short": "Pour que les yeux s'habituent à la lumière du dehors.",
+  "body": "La nuit, l'équipage baisse les lumières au décollage et à l'atterrissage. C'est une précaution de routine, faite à chaque vol de nuit.",
+  "keywords": [
+   "lumière",
+   "lumières",
+   "noir",
+   "éteint",
+   "éteinte",
+   "sombre",
+   "nuit"
+  ]
+ },
+ {
+  "id": "pilots",
+  "symbol": "person.2",
+  "phases": [],
+  "title": "Puis-je faire confiance aux pilotes ?",
+  "short": "Ils sont au moins deux, et sont contrôlés encore et encore.",
+  "body": "Un avion de ligne a au moins deux pilotes, et chacun peut le piloter seul. Pendant toute leur carrière, ils retournent au simulateur pour s'entraîner aux pannes rares et passer des examens. Des contrôleurs et des équipes au sol suivent aussi le vol.",
+  "keywords": [
+   "pilote",
+   "pilotes",
+   "confiance",
+   "formation",
+   "commandant",
+   "dort",
+   "malade",
+   "malaise",
+   "expérience"
+  ]
+ },
+ {
+  "id": "crosswind",
+  "symbol": "wind.circle",
+  "phases": [],
+  "title": "Il y a du vent. Peut-on atterrir ?",
+  "short": "Oui. Chaque avion a des limites de vent, et les pilotes les respectent.",
+  "body": "Avec un vent de côté, l'avion peut arriver un peu de travers puis se redresser juste avant de toucher. Tu sentiras des mouvements près du sol. Si le vent dépasse la limite, les pilotes attendent ou vont vers un autre aéroport.",
+  "keywords": [
+   "vent",
+   "venteux",
+   "rafale",
+   "rafales",
+   "travers",
+   "atterrir",
+   "atterrissage",
+   "tangue",
+   "tempête"
+  ]
+ },
+ {
+  "id": "ocean",
+  "symbol": "water.waves",
+  "phases": [],
+  "title": "Et s'il se passe quelque chose au-dessus de l'océan ?",
+  "short": "Un aéroport adapté fait toujours partie du plan.",
+  "body": "Les longs vols au-dessus de l'eau suivent des règles qui gardent l'avion à portée d'un aéroport, même avec un seul moteur. La route, le carburant et les solutions de secours sont calculés avant le départ.",
+  "keywords": [
+   "océan",
+   "mer",
+   "eau",
+   "atlantique",
+   "pacifique",
+   "milieu",
+   "loin"
+  ]
+ },
+ {
+  "id": "doors",
+  "symbol": "door.left.hand.closed",
+  "phases": [],
+  "title": "Quelqu'un peut-il ouvrir la porte en vol ?",
+  "short": "Non. La pression de l'air la maintient fermée.",
+  "body": "À l'altitude de croisière, l'air de la cabine pousse sur les portes avec une force de plusieurs tonnes, et leur forme fait que cette pression les garde fermées. Personne n'est assez fort pour les ouvrir.",
+  "keywords": [
+   "porte",
+   "portes",
+   "ouvrir",
+   "ouvre",
+   "passager",
+   "issue",
+   "sortie"
+  ]
+ },
+ {
+  "id": "air",
+  "symbol": "aqi.low",
+  "phases": [],
+  "title": "Y a-t-il assez d'air ici ?",
+  "short": "Oui. L'air de la cabine est renouvelé en permanence.",
+  "body": "De l'air neuf venu de l'extérieur est ajouté en continu, et le reste passe dans des filtres fins. La sensation d'étouffer vient souvent d'une respiration trop rapide. Expire plus longtemps que tu n'inspires, et la sensation se calme.",
+  "keywords": [
+   "air",
+   "respirer",
+   "respire",
+   "oxygène",
+   "étouffer",
+   "étouffe",
+   "suffoquer",
+   "souffle",
+   "masque"
+  ]
+ },
+ {
+  "id": "trapped",
+  "symbol": "figure.seated.side",
+  "phases": [],
+  "title": "Je me sens enfermé",
+  "short": "La sensation est réelle, et elle passe. Tu as plus de choix qu'il n'y paraît.",
+  "body": "Ton cerveau cherche une sortie, mais il n'y a aucun danger à fuir. Ouvre l'aération, desserre ton col, pose les deux pieds à plat. Quand le voyant de ceinture s'éteint, marche jusqu'au fond et demande de l'eau à l'équipage. Dis-leur que tu es nerveux : ils aident des gens comme toi tous les jours.",
+  "keywords": [
+   "enfermé",
+   "enfermée",
+   "coincé",
+   "claustrophobie",
+   "claustrophobe",
+   "sortir",
+   "fuir",
+   "étroit",
+   "serré"
+  ]
+ },
+ {
+  "id": "panic",
+  "symbol": "heart",
+  "phases": [],
+  "title": "Je crois que je fais une crise de panique",
+  "short": "C'est très désagréable, ça monte, puis ça redescend tout seul.",
+  "body": "Une crise de panique est une fausse alerte. Le cœur s'emballe, les mains picotent, tout semble irréel. Elle atteint en général son maximum en quelques minutes, puis retombe. Ne lutte pas : expire lentement, nomme cinq choses que tu vois et laisse passer la vague. Si tu as mal à la poitrine ou si tu penses que c'est autre chose, appelle tout de suite l'équipage.",
+  "keywords": [
+   "panique",
+   "crise",
+   "cœur",
+   "coeur",
+   "évanouir",
+   "malaise",
+   "vertige",
+   "tremble",
+   "picote",
+   "anxiété",
+   "angoisse",
+   "peur",
+   "terrifié",
+   "stress"
+  ]
+ },
+ {
+  "id": "seat",
+  "symbol": "chair",
+  "phases": [
+   "ground"
+  ],
+  "title": "Où est-on le moins secoué ?",
+  "short": "Au-dessus des ailes, vers le milieu de l'avion.",
+  "body": "L'avion bouge autour de son centre : les places au-dessus des ailes sont celles qui bougent le moins. L'arrière ressent le plus les secousses. Le couloir donne plus de liberté, le hublot offre un horizon à tes yeux.",
+  "keywords": [
+   "siège",
+   "sièges",
+   "place",
+   "places",
+   "meilleure",
+   "où",
+   "asseoir",
+   "rang",
+   "arrière",
+   "avant",
+   "couloir",
+   "hublot"
+  ]
+ },
+ {
+  "id": "delay",
+  "symbol": "wrench.and.screwdriver",
+  "phases": [
+   "ground"
+  ],
+  "title": "Le vol est retardé pour une vérification technique",
+  "short": "C'est la sécurité qui fonctionne, pas qui échoue.",
+  "body": "Les avions ont plusieurs exemplaires de chaque système important, et une liste stricte dit ce qui doit marcher avant de partir. Quand un point demande de l'attention, l'avion attend. Un retard veut dire que quelqu'un a vérifié et a pris le temps.",
+  "keywords": [
+   "retard",
+   "retardé",
+   "technique",
+   "vérification",
+   "réparation",
+   "mécanicien",
+   "problème",
+   "maintenance",
+   "entretien",
+   "vieux"
+  ]
+ },
+ {
+  "id": "crash",
+  "symbol": "shield",
+  "phases": [],
+  "title": "Est-ce qu'on va s'écraser ?",
+  "short": "C'est ta peur qui le dit. Rien dans ton vol ne le dit.",
+  "body": "La peur ressemble à une certitude, mais ce n'est qu'une alarme dans ton corps. L'avion est l'un des moyens de voyager les plus sûrs, bien plus sûr que la route jusqu'à l'aéroport. Avions, équipages et contrôleurs sont organisés autour d'une idée : une chose peut mal tourner et tout le monde rentre quand même chez soi. Regarde l'équipage : pour eux, c'est une journée de travail ordinaire.",
+  "keywords": [
+   "écraser",
+   "écrase",
+   "crash",
+   "crasher",
+   "mourir",
+   "mort",
+   "morts",
+   "tuer",
+   "survivre",
+   "accident",
+   "accidents",
+   "chance",
+   "chances",
+   "probabilité",
+   "statistiques",
+   "exploser"
+  ]
+ },
+ {
+  "id": "comfort",
+  "symbol": "hands.sparkles",
+  "phases": [],
+  "title": "Dis-moi que ça va aller",
+  "short": "Je ne vois pas l'avenir, mais je peux rester avec toi maintenant.",
+  "body": "Personne ne peut rien promettre sur aucune journée, au sol ou en l'air. Ce qui est vrai, c'est que des milliers de vols comme le tien se posent aujourd'hui, et que cette sensation va redescendre. Pose les deux pieds par terre, relâche les épaules et expire lentement avec moi. Tu n'as qu'une chose à faire : la prochaine minute.",
+  "keywords": [
+   "promets",
+   "promettre",
+   "promesse",
+   "aller",
+   "aide",
+   "aider",
+   "seul",
+   "seule",
+   "rassure",
+   "rassurer",
+   "pleure",
+   "pleurer"
+  ]
+ },
+ {
+  "id": "plane-type",
+  "symbol": "airplane.circle",
+  "phases": [
+   "ground"
+  ],
+  "title": "Ce type d'avion est-il sûr ?",
+  "short": "S'il transporte des passagers, il est autorisé, inspecté et surveillé.",
+  "body": "Chaque avion de ligne doit être autorisé par les autorités de l'aviation, et un problème trouvé sur l'un est recherché sur tous les autres. Quand un doute est sérieux, ce type reste au sol jusqu'à ce qu'il soit réglé. L'âge compte moins que l'entretien : les pièces sont vérifiées et remplacées selon un calendrier, pendant toute la vie de l'avion.",
+  "keywords": [
+   "type",
+   "modèle",
+   "boeing",
+   "airbus",
+   "max",
+   "hélice",
+   "hélices",
+   "petit",
+   "compagnie",
+   "low",
+   "cost",
+   "marque"
+  ]
+ },
+ {
+  "id": "smell",
+  "symbol": "nose",
+  "phases": [
+   "ground",
+   "takeoff"
+  ],
+  "title": "Il y a une odeur bizarre",
+  "short": "Souvent du carburant au sol, un four ou du café en vol.",
+  "body": "À la porte et pendant le roulage, les gaz d'autres avions peuvent entrer un instant dans la cabine. En vol, les fours et les cafetières ont leur propre odeur. Si elle te gêne ou ne passe pas, dis-le à l'équipage : ils veulent le savoir, et vérifier est leur métier.",
+  "keywords": [
+   "odeur",
+   "odeurs",
+   "sent",
+   "brûlé",
+   "brûle",
+   "kérosène",
+   "essence",
+   "gaz"
+  ]
+ },
+ {
+  "id": "medicine",
+  "symbol": "pills",
+  "phases": [
+   "ground"
+  ],
+  "title": "Puis-je boire ou prendre quelque chose pour me calmer ?",
+  "short": "Demande à un médecin ou un pharmacien avant le voyage, et vas-y doucement sur l'alcool.",
+  "body": "Certaines personnes ont une ordonnance pour prendre l'avion. Seul un professionnel qui te connaît peut dire ce qui te convient, et mieux vaut l'essayer d'abord chez toi. L'alcool semble calmer, puis il abîme le sommeil et renforce l'anxiété, et il ne se mélange pas avec un calmant. L'eau, un repas et une respiration lente sont toujours de bons choix.",
+  "keywords": [
+   "boire",
+   "alcool",
+   "vin",
+   "bière",
+   "médicament",
+   "médicaments",
+   "pilule",
+   "cachet",
+   "xanax",
+   "calmant",
+   "somnifère"
+  ]
+ },
+ {
+  "id": "relax",
+  "symbol": "headphones",
+  "phases": [
+   "climb",
+   "cruise"
+  ],
+  "title": "Comment passer le temps et me détendre ?",
+  "short": "Donne une petite tâche à ta tête, et du confort à ton corps.",
+  "body": "La peur adore une tête vide. Choisis un film que tu connais déjà, compte à rebours depuis 300 de trois en trois, ou raconte ton voyage à ton voisin. Desserre tes chaussures, garde-toi au chaud, bois de l'eau, évite le café. Et ne regarde l'heure qu'une fois par heure.",
+  "keywords": [
+   "détendre",
+   "dormir",
+   "sommeil",
+   "ennui",
+   "temps",
+   "distraire",
+   "distraction",
+   "musique",
+   "long",
+   "heures",
+   "calmer"
+  ]
+ }
+]
