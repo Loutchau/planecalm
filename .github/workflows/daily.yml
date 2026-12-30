@@ -1,0 +1,23 @@
+name: Daily forecasts
+on:
+  schedule: [{ cron: "40 5 * * *" }, { cron: "40 17 * * *" }]
+  workflow_dispatch:
+  push: { branches: [main] }
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  publish:
+    runs-on: macos-26
+    timeout-minutes: 15
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - id: pages
+        uses: actions/configure-pages@v5
+      # Exits with an error when too much weather is missing: the previous site then stays online.
+      - run: chmod +x planecalm-site && ./planecalm-site out --base "${{ vars.SITE_URL || steps.pages.outputs.base_url }}" --contact "${{ vars.CONTACT || 'support@loutchau.dev' }}" ${APP:+--app "$APP"} && cp icon.png out/
+        env: { APP: "${{ vars.APP_URL }}" }
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: out }
+      - id: deploy
+        uses: actions/deploy-pages@v4
