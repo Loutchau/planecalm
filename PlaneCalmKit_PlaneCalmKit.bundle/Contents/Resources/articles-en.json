@@ -1,671 +1,686 @@
-[
- {
-  "id": "bumps",
-  "symbol": "wind",
-  "phases": [
-   "climb",
-   "cruise",
-   "descent"
-  ],
-  "title": "Is turbulence dangerous for the plane?",
-  "short": "No. The plane is built for far more than you will feel.",
-  "body": "Turbulence is simply air moving at different speeds, like a boat crossing small waves. Every airliner must carry at least two and a half times its weight without damage, and one and a half times that again without breaking. Bumps that feel strong usually add a few tenths of that. The real risk is an unbuckled passenger, so keep your belt fastened and you have done your part.",
-  "keywords": [
-   "turbulence",
-   "bump",
-   "bumps",
-   "shake",
-   "shaking",
-   "dangerous",
-   "crash",
-   "safe",
-   "rough",
-   "air",
-   "scary"
-  ]
- },
- {
-  "id": "drop",
-  "symbol": "arrow.down.to.line",
-  "phases": [
-   "climb",
-   "cruise",
-   "descent"
-  ],
-  "title": "Why does it feel like we are dropping?",
-  "short": "Your inner ear exaggerates. The real change is usually small.",
-  "body": "Your balance system reacts to changes in speed, not to height. A quick dip can feel like a long fall, while the plane has often moved only a few metres in a sky that is kilometres deep. The lift never switches off: the wings keep carrying the plane through the whole bump.",
-  "keywords": [
-   "drop",
-   "dropping",
-   "fall",
-   "falling",
-   "stomach",
-   "sinking",
-   "plunge",
-   "altitude",
-   "lose"
-  ]
- },
- {
-  "id": "wings",
-  "symbol": "airplane",
-  "phases": [
-   "takeoff",
-   "climb",
-   "cruise"
-  ],
-  "title": "The wings are bending. Is that normal?",
-  "short": "Yes. Flexible wings are strong wings.",
-  "body": "Wings are made to flex, like a tree in the wind. The movement absorbs the bumps so the cabin moves less. Before a new airliner may carry passengers, its structure is loaded far beyond anything expected in service.",
-  "keywords": [
-   "wing",
-   "wings",
-   "bend",
-   "bending",
-   "flex",
-   "flapping",
-   "break",
-   "snap"
-  ]
- },
- {
-  "id": "takeoff-sounds",
-  "symbol": "speaker.wave.2",
-  "phases": [
-   "ground",
-   "takeoff"
-  ],
-  "title": "What are all the noises at takeoff?",
-  "short": "A roar, a few thumps, a whirr: engines, wheels and flaps doing their job.",
-  "body": "The engines spin up and you are pushed into your seat for about half a minute. Just after leaving the ground, a thump under the floor is the wheels folding away. A whirring sound is the flaps sliding back into the wings. Each one happens on every flight.",
-  "keywords": [
-   "noise",
-   "noises",
-   "sound",
-   "sounds",
-   "takeoff",
-   "thump",
-   "bang",
-   "roar",
-   "whirr",
-   "wheels",
-   "gear",
-   "flaps",
-   "clunk"
-  ]
- },
- {
-  "id": "quiet-engines",
-  "symbol": "speaker.slash",
-  "phases": [
-   "takeoff",
-   "climb"
-  ],
-  "title": "The engines just got quieter. Why?",
-  "short": "It is planned. The plane needs less power once it is climbing.",
-  "body": "One or two minutes after takeoff, the pilots reduce power on purpose. It saves the engines and keeps the noise down for people below. You may feel lighter for a moment, as if sinking. The plane is still climbing.",
-  "keywords": [
-   "engine",
-   "engines",
-   "quiet",
-   "quieter",
-   "silence",
-   "stopped",
-   "power",
-   "reduce",
-   "slow",
-   "slowing",
-   "after",
-   "takeoff"
-  ]
- },
- {
-  "id": "chimes",
-  "symbol": "bell",
-  "phases": [
-   "climb",
-   "cruise",
-   "descent"
-  ],
-  "title": "What does the \"ding\" mean?",
-  "short": "It is a doorbell, not an alarm.",
-  "body": "Chimes tell the crew that a passenger is calling, that a colleague wants to talk, or that the seat belt sign changed. If the crew keeps going about its work, so can you.",
-  "keywords": [
-   "ding",
-   "chime",
-   "chimes",
-   "bell",
-   "beep",
-   "alarm",
-   "signal",
-   "seat",
-   "belt",
-   "sign"
-  ]
- },
- {
-  "id": "landing-sounds",
-  "symbol": "airplane.arrival",
-  "phases": [
-   "descent",
-   "landed"
-  ],
-  "title": "What will I hear before landing?",
-  "short": "Whirrs, a thump, then a loud roar on the ground. All planned.",
-  "body": "The flaps slide out with a whirr. The wheels come down with a thump and a rush of air. After touchdown, panels rise on the wings and the engines roar as they help to slow the plane. A firm touchdown is often a good one, especially on a wet runway.",
-  "keywords": [
-   "landing",
-   "noise",
-   "noises",
-   "sound",
-   "sounds",
-   "touchdown",
-   "hard",
-   "brake",
-   "roar",
-   "wheels",
-   "gear",
-   "flaps",
-   "reverse"
-  ]
- },
- {
-  "id": "engine-out",
-  "symbol": "engine.combustion",
-  "phases": [],
-  "title": "What if an engine stops?",
-  "short": "The plane keeps flying, and lands normally with the other one.",
-  "body": "Every twin-engine airliner must be able to take off, climb and land on a single engine. Pilots rehearse it regularly in a simulator. Even without any engine a plane does not fall: it glides, for well over a hundred kilometres from cruising altitude.",
-  "keywords": [
-   "engine",
-   "engines",
-   "fail",
-   "failure",
-   "stop",
-   "stops",
-   "fire",
-   "glide",
-   "without",
-   "power",
-   "lose"
-  ]
- },
- {
-  "id": "lightning",
-  "symbol": "cloud.bolt",
-  "phases": [],
-  "title": "What if lightning hits the plane?",
-  "short": "It flows along the outside and leaves. You are inside a metal-like shell.",
-  "body": "Airliners are struck from time to time over their life and are designed for it. The current runs along the skin and exits, often from a wing tip or the tail. You may see a flash and hear a bang. Pilots also steer around storms, with radar that shows them the rain ahead.",
-  "keywords": [
-   "lightning",
-   "storm",
-   "thunder",
-   "thunderstorm",
-   "struck",
-   "strike",
-   "electric",
-   "rain"
-  ]
- },
- {
-  "id": "go-around",
-  "symbol": "arrow.up.forward",
-  "phases": [
-   "descent"
-  ],
-  "title": "We were landing and we are climbing again!",
-  "short": "That is a go-around, a normal and well-practised choice.",
-  "body": "If the runway is not free, the wind shifts or the approach is not exactly right, pilots climb and come back. The engines get loud and the nose goes up. It is the careful option. Expect ten to twenty more minutes.",
-  "keywords": [
-   "go",
-   "around",
-   "climbing",
-   "again",
-   "landing",
-   "aborted",
-   "missed",
-   "approach",
-   "up",
-   "again",
-   "circle"
-  ]
- },
- {
-  "id": "holding",
-  "symbol": "arrow.triangle.2.circlepath",
-  "phases": [
-   "cruise",
-   "descent"
-  ],
-  "title": "Why are we flying in circles?",
-  "short": "We are waiting our turn to land.",
-  "body": "Busy airports make planes queue in the sky, each at its own height. Planes carry extra fuel for waiting and for reaching another airport.",
-  "keywords": [
-   "circle",
-   "circles",
-   "circling",
-   "waiting",
-   "hold",
-   "holding",
-   "fuel",
-   "turning",
-   "around"
-  ]
- },
- {
-  "id": "turns",
-  "symbol": "arrow.turn.up.right",
-  "phases": [
-   "takeoff",
-   "climb",
-   "descent"
-  ],
-  "title": "The plane is leaning a lot. Can it tip over?",
-  "short": "No. Turns are gentle and well inside the limits.",
-  "body": "A plane leans to turn, like a bicycle. Normal turns stay around 25 degrees, though the window view makes it look like more. The pilots and the automatic systems hold that angle precisely.",
-  "keywords": [
-   "lean",
-   "leaning",
-   "tilt",
-   "tilting",
-   "tip",
-   "turn",
-   "turning",
-   "bank",
-   "banking",
-   "roll",
-   "over",
-   "side"
-  ]
- },
- {
-  "id": "mist",
-  "symbol": "humidity",
-  "phases": [
-   "ground",
-   "takeoff",
-   "descent"
-  ],
-  "title": "White mist is coming out of the vents",
-  "short": "It is water vapour, like breath on a cold day.",
-  "body": "When cool, dry air from the vents meets warm, humid cabin air, tiny droplets form. It looks like smoke but has no smell and fades after a few minutes.",
-  "keywords": [
-   "mist",
-   "smoke",
-   "fog",
-   "white",
-   "vents",
-   "vapor",
-   "vapour",
-   "steam",
-   "smell"
-  ]
- },
- {
-  "id": "ears",
-  "symbol": "ear",
-  "phases": [
-   "climb",
-   "descent"
-  ],
-  "title": "My ears hurt or feel blocked",
-  "short": "Swallow, yawn or sip water. It is only pressure.",
-  "body": "Cabin pressure changes slowly during climb and descent. Swallowing or yawning lets your ears catch up. You can also pinch your nose, close your mouth and blow very gently. Start early in the descent, and avoid sleeping through it if your ears are sensitive.",
-  "keywords": [
-   "ear",
-   "ears",
-   "pain",
-   "hurt",
-   "blocked",
-   "pop",
-   "popping",
-   "pressure",
-   "deaf"
-  ]
- },
- {
-  "id": "lights-off",
-  "symbol": "moon",
-  "phases": [
-   "ground",
-   "takeoff",
-   "descent"
-  ],
-  "title": "Why did the cabin lights go off?",
-  "short": "So everyone's eyes are used to the light outside.",
-  "body": "At night, crews dim the lights for takeoff and landing. It is a routine precaution, done on every night flight.",
-  "keywords": [
-   "light",
-   "lights",
-   "dark",
-   "dim",
-   "off",
-   "night"
-  ]
- },
- {
-  "id": "pilots",
-  "symbol": "person.2",
-  "phases": [],
-  "title": "Can I trust the pilots?",
-  "short": "There are at least two, and they are checked again and again.",
-  "body": "Airline crews have at least two pilots, and each one can fly the plane alone. Throughout their career they return to simulators to practise rare problems and be examined. Controllers on the ground and dispatchers follow the flight too.",
-  "keywords": [
-   "pilot",
-   "pilots",
-   "trust",
-   "trained",
-   "training",
-   "captain",
-   "asleep",
-   "sick",
-   "heart",
-   "experience"
-  ]
- },
- {
-  "id": "crosswind",
-  "symbol": "wind.circle",
-  "phases": [],
-  "title": "It is windy. Can we land safely?",
-  "short": "Yes. Every plane has wind limits, and pilots respect them.",
-  "body": "In a side wind the plane may point slightly away from the runway, then straighten just before touching down. You will feel some wobbling near the ground. If the wind is above the limit, pilots wait or go to another airport.",
-  "keywords": [
-   "wind",
-   "windy",
-   "crosswind",
-   "gust",
-   "gusts",
-   "landing",
-   "wobble",
-   "sideways",
-   "storm"
-  ]
- },
- {
-  "id": "ocean",
-  "symbol": "water.waves",
-  "phases": [],
-  "title": "What if something happens over the ocean?",
-  "short": "A suitable airport is always part of the plan.",
-  "body": "Long flights over water follow rules that keep the plane within reach of an airport, even on one engine. The route, the fuel and the alternatives are worked out before departure.",
-  "keywords": [
-   "ocean",
-   "sea",
-   "water",
-   "atlantic",
-   "pacific",
-   "over",
-   "middle",
-   "nowhere",
-   "land"
-  ]
- },
- {
-  "id": "doors",
-  "symbol": "door.left.hand.closed",
-  "phases": [],
-  "title": "Can someone open the door in flight?",
-  "short": "No. The air pressure holds it shut.",
-  "body": "At cruising altitude the cabin air pushes on the doors with a force of several tonnes, and they are shaped so that this pressure keeps them closed. Nobody is strong enough to open one.",
-  "keywords": [
-   "door",
-   "doors",
-   "open",
-   "opened",
-   "opening",
-   "passenger",
-   "exit"
-  ]
- },
- {
-  "id": "air",
-  "symbol": "aqi.low",
-  "phases": [],
-  "title": "Is there enough air in here?",
-  "short": "Yes. The cabin air is renewed constantly.",
-  "body": "Fresh air from outside is mixed in all the time, and the rest passes through fine filters. Feeling short of breath usually comes from breathing too fast. Breathe out longer than you breathe in and the feeling eases.",
-  "keywords": [
-   "air",
-   "breathe",
-   "breathing",
-   "oxygen",
-   "suffocate",
-   "stuffy",
-   "breath",
-   "mask"
-  ]
- },
- {
-  "id": "trapped",
-  "symbol": "figure.seated.side",
-  "phases": [],
-  "title": "I feel trapped",
-  "short": "The feeling is real, and it passes. You have more choices than it seems.",
-  "body": "Your brain is asking for a way out, but there is no danger to escape. Open the air vent, loosen your collar, put both feet flat on the floor. When the belt sign is off, walk to the back and ask the crew for water. Tell them you are nervous: they help people like you every day.",
-  "keywords": [
-   "trapped",
-   "claustrophobia",
-   "claustrophobic",
-   "stuck",
-   "escape",
-   "get",
-   "out",
-   "closed",
-   "small",
-   "space"
-  ]
- },
- {
-  "id": "panic",
-  "symbol": "heart",
-  "phases": [],
-  "title": "I think I am having a panic attack",
-  "short": "It feels awful, it peaks, and it goes down by itself.",
-  "body": "A panic attack is a false alarm. Your heart races, your hands tingle, you feel unreal. It usually peaks within minutes and then fades. Do not fight it: breathe out slowly, name five things you can see, and let the wave pass. If you have chest pain or feel this is something else, call the crew right away.",
-  "keywords": [
-   "panic",
-   "attack",
-   "heart",
-   "racing",
-   "faint",
-   "fainting",
-   "dizzy",
-   "shaking",
-   "tingling",
-   "anxiety",
-   "anxious",
-   "scared",
-   "afraid",
-   "terrified"
-  ]
- },
- {
-  "id": "seat",
-  "symbol": "chair",
-  "phases": [
-   "ground"
-  ],
-  "title": "Where is the smoothest seat?",
-  "short": "Over the wings, near the middle of the plane.",
-  "body": "The plane moves around its centre, so seats over the wings travel the least. The back feels the bumps the most. An aisle seat gives more freedom, a window seat gives your eyes a horizon.",
-  "keywords": [
-   "seat",
-   "seats",
-   "best",
-   "smoothest",
-   "where",
-   "sit",
-   "row",
-   "back",
-   "front",
-   "aisle",
-   "window"
-  ]
- },
- {
-  "id": "delay",
-  "symbol": "wrench.and.screwdriver",
-  "phases": [
-   "ground"
-  ],
-  "title": "The flight is late for a technical check",
-  "short": "That is safety working, not failing.",
-  "body": "Planes carry several copies of every important system, and a strict list says what must work before leaving. When something on it needs attention, the plane waits. A delay means someone checked and took the time.",
-  "keywords": [
-   "delay",
-   "delayed",
-   "late",
-   "technical",
-   "check",
-   "repair",
-   "mechanic",
-   "problem",
-   "maintenance",
-   "old"
-  ]
- },
- {
-  "id": "crash",
-  "symbol": "shield",
-  "phases": [],
-  "title": "Are we going to crash?",
-  "short": "Your fear says so. Nothing about your flight does.",
-  "body": "Fear feels like knowledge, but it is only an alarm in your body. Flying is one of the safest ways to travel, far safer than the drive to the airport. Planes, crews and controllers are all built around one idea: something can go wrong and everyone still gets home. Look at the crew: this is an ordinary working day for them.",
-  "keywords": [
-   "crash",
-   "crashing",
-   "die",
-   "dying",
-   "death",
-   "dead",
-   "kill",
-   "survive",
-   "accident",
-   "accidents",
-   "odds",
-   "probability",
-   "statistics",
-   "safe",
-   "explode"
-  ]
- },
- {
-  "id": "comfort",
-  "symbol": "hands.sparkles",
-  "phases": [],
-  "title": "Tell me it will be all right",
-  "short": "I can't see the future, but I can stay with you now.",
-  "body": "No one can promise anything about any day, on the ground or in the air. What is true is that thousands of flights like yours land today, and that this feeling will go down. Put both feet on the floor, let your shoulders drop, and breathe out slowly with me. You only have to do the next minute.",
-  "keywords": [
-   "promise",
-   "okay",
-   "alright",
-   "fine",
-   "help",
-   "alone",
-   "reassure",
-   "please",
-   "cry",
-   "crying"
-  ]
- },
- {
-  "id": "plane-type",
-  "symbol": "airplane.circle",
-  "phases": [
-   "ground"
-  ],
-  "title": "Is this type of plane safe?",
-  "short": "If it flies passengers, it is approved, inspected and watched.",
-  "body": "Every airliner must be approved by aviation authorities, and any problem found on one is looked for on all the others. When a doubt is serious, that type stays on the ground until it is solved. Age matters less than maintenance: parts are checked and replaced on a schedule all through a plane's life.",
-  "keywords": [
-   "type",
-   "model",
-   "boeing",
-   "airbus",
-   "max",
-   "propeller",
-   "small",
-   "airline",
-   "company",
-   "cheap",
-   "low",
-   "cost",
-   "brand"
-  ]
- },
- {
-  "id": "smell",
-  "symbol": "nose",
-  "phases": [
-   "ground",
-   "takeoff"
-  ],
-  "title": "There is a strange smell",
-  "short": "Usually fuel on the ground, ovens or coffee in the air.",
-  "body": "At the gate and while taxiing, exhaust from other planes can get into the cabin for a moment. In flight, galley ovens and coffee makers have their own smell. If it bothers you or does not fade, tell the crew: they want to know, and checking is their job.",
-  "keywords": [
-   "smell",
-   "smells",
-   "odor",
-   "odour",
-   "burning",
-   "burnt",
-   "fuel",
-   "kerosene",
-   "gas"
-  ]
- },
- {
-  "id": "medicine",
-  "symbol": "pills",
-  "phases": [
-   "ground"
-  ],
-  "title": "Can I drink or take something to calm down?",
-  "short": "Ask a doctor or pharmacist before the trip, and go easy on alcohol.",
-  "body": "Some people are prescribed something for flying. Only a professional who knows you can say what suits you, and it is best tried at home first. Alcohol can feel calming, then makes sleep worse and anxiety stronger, and it must not be mixed with calming medicine. Water, food and slow breathing are always safe choices.",
-  "keywords": [
-   "drink",
-   "alcohol",
-   "wine",
-   "beer",
-   "pill",
-   "pills",
-   "medicine",
-   "medication",
-   "xanax",
-   "sedative",
-   "sleeping",
-   "tablet",
-   "drug"
-  ]
- },
- {
-  "id": "relax",
-  "symbol": "headphones",
-  "phases": [
-   "climb",
-   "cruise"
-  ],
-  "title": "How can I pass the time and relax?",
-  "short": "Give your mind a small job, and your body some comfort.",
-  "body": "Fear loves an empty mind. Pick a film you already know, count backwards from 300 by threes, or tell a neighbour about your trip. Loosen your shoes, stay warm, drink water, skip the coffee. Then check the time only once an hour.",
-  "keywords": [
-   "relax",
-   "sleep",
-   "sleeping",
-   "bored",
-   "time",
-   "distract",
-   "distraction",
-   "music",
-   "long",
-   "hours",
-   "calm"
-  ]
- }
+{
+"articles": [
+{
+"id": "bumps",
+"symbol": "wind",
+"phases": [
+"climb",
+"cruise",
+"descent"
+],
+"title": "Is turbulence dangerous for the plane?",
+"short": "No. The plane is built for far more than you will feel.",
+"body": "Turbulence is simply air moving at different speeds, like a boat crossing small waves. Every airliner must carry at least two and a half times its weight without damage, and one and a half times that again without breaking. Bumps that feel strong usually add a few tenths of that. The real risk is an unbuckled passenger, so keep your belt fastened and you have done your part.",
+"keywords": [
+"turbulence",
+"bump",
+"bumps",
+"shake",
+"shaking",
+"dangerous",
+"crash",
+"safe",
+"rough",
+"air",
+"scary"
 ]
+},
+{
+"id": "drop",
+"symbol": "arrow.down.to.line",
+"phases": [
+"climb",
+"cruise",
+"descent"
+],
+"title": "Why does it feel like we are dropping?",
+"short": "Your inner ear exaggerates. The real change is usually small.",
+"body": "Your balance system reacts to changes in speed, not to height. A quick dip can feel like a long fall, while the plane has often moved only a few metres in a sky that is kilometres deep. The lift never switches off: the wings keep carrying the plane through the whole bump.",
+"keywords": [
+"drop",
+"dropping",
+"fall",
+"falling",
+"stomach",
+"sinking",
+"plunge",
+"altitude",
+"lose"
+]
+},
+{
+"id": "wings",
+"symbol": "airplane",
+"phases": [
+"takeoff",
+"climb",
+"cruise"
+],
+"title": "The wings are bending. Is that normal?",
+"short": "Yes. Flexible wings are strong wings.",
+"body": "Wings are made to flex, like a tree in the wind. The movement absorbs the bumps so the cabin moves less. Before a new airliner may carry passengers, its structure is loaded far beyond anything expected in service.",
+"keywords": [
+"wing",
+"wings",
+"bend",
+"bending",
+"flex",
+"flapping",
+"break",
+"snap"
+]
+},
+{
+"id": "takeoff-sounds",
+"symbol": "speaker.wave.2",
+"phases": [
+"ground",
+"takeoff"
+],
+"title": "What are all the noises at takeoff?",
+"short": "A roar, a few thumps, a whirr: engines, wheels and flaps doing their job.",
+"body": "The engines spin up and you are pushed into your seat for about half a minute. Just after leaving the ground, a thump under the floor is the wheels folding away. A whirring sound is the flaps sliding back into the wings. Each one happens on every flight.",
+"keywords": [
+"noise",
+"noises",
+"sound",
+"sounds",
+"takeoff",
+"thump",
+"bang",
+"roar",
+"whirr",
+"wheels",
+"gear",
+"flaps",
+"clunk"
+]
+},
+{
+"id": "quiet-engines",
+"symbol": "speaker.slash",
+"phases": [
+"takeoff",
+"climb"
+],
+"title": "The engines just got quieter. Why?",
+"short": "It is planned. The plane needs less power once it is climbing.",
+"body": "One or two minutes after takeoff, the pilots reduce power on purpose. It saves the engines and keeps the noise down for people below. You may feel lighter for a moment, as if sinking. The plane is still climbing.",
+"keywords": [
+"engine",
+"engines",
+"quiet",
+"quieter",
+"silence",
+"stopped",
+"power",
+"reduce",
+"slow",
+"slowing",
+"after",
+"takeoff"
+]
+},
+{
+"id": "chimes",
+"symbol": "bell",
+"phases": [
+"climb",
+"cruise",
+"descent"
+],
+"title": "What does the \"ding\" mean?",
+"short": "It is a doorbell, not an alarm.",
+"body": "Chimes tell the crew that a passenger is calling, that a colleague wants to talk, or that the seat belt sign changed. If the crew keeps going about its work, so can you.",
+"keywords": [
+"ding",
+"chime",
+"chimes",
+"bell",
+"beep",
+"alarm",
+"signal",
+"seat",
+"belt",
+"sign"
+]
+},
+{
+"id": "landing-sounds",
+"symbol": "airplane.arrival",
+"phases": [
+"descent",
+"landed"
+],
+"title": "What will I hear before landing?",
+"short": "Whirrs, a thump, then a loud roar on the ground. All planned.",
+"body": "The flaps slide out with a whirr. The wheels come down with a thump and a rush of air. After touchdown, panels rise on the wings and the engines roar as they help to slow the plane. A firm touchdown is often a good one, especially on a wet runway.",
+"keywords": [
+"landing",
+"noise",
+"noises",
+"sound",
+"sounds",
+"touchdown",
+"hard",
+"brake",
+"roar",
+"wheels",
+"gear",
+"flaps",
+"reverse"
+]
+},
+{
+"id": "engine-out",
+"symbol": "engine.combustion",
+"phases": [],
+"title": "What if an engine stops?",
+"short": "The plane keeps flying, and lands normally with the other one.",
+"body": "Every twin-engine airliner must be able to take off, climb and land on a single engine. Pilots rehearse it regularly in a simulator. Even without any engine a plane does not fall: it glides, for well over a hundred kilometres from cruising altitude.",
+"keywords": [
+"engine",
+"engines",
+"fail",
+"failure",
+"stop",
+"stops",
+"fire",
+"glide",
+"without",
+"power",
+"lose"
+]
+},
+{
+"id": "lightning",
+"symbol": "cloud.bolt",
+"phases": [],
+"title": "What if lightning hits the plane?",
+"short": "It flows along the outside and leaves. You are inside a metal-like shell.",
+"body": "Airliners are struck from time to time over their life and are designed for it. The current runs along the skin and exits, often from a wing tip or the tail. You may see a flash and hear a bang. Pilots also steer around storms, with radar that shows them the rain ahead.",
+"keywords": [
+"lightning",
+"storm",
+"thunder",
+"thunderstorm",
+"struck",
+"strike",
+"electric",
+"rain"
+]
+},
+{
+"id": "go-around",
+"symbol": "arrow.up.forward",
+"phases": [
+"descent"
+],
+"title": "We were landing and we are climbing again!",
+"short": "That is a go-around, a normal and well-practised choice.",
+"body": "If the runway is not free, the wind shifts or the approach is not exactly right, pilots climb and come back. The engines get loud and the nose goes up. It is the careful option. Expect ten to twenty more minutes.",
+"keywords": [
+"go",
+"around",
+"climbing",
+"again",
+"landing",
+"aborted",
+"missed",
+"approach",
+"up",
+"again",
+"circle"
+]
+},
+{
+"id": "holding",
+"symbol": "arrow.triangle.2.circlepath",
+"phases": [
+"cruise",
+"descent"
+],
+"title": "Why are we flying in circles?",
+"short": "We are waiting our turn to land.",
+"body": "Busy airports make planes queue in the sky, each at its own height. Planes carry extra fuel for waiting and for reaching another airport.",
+"keywords": [
+"circle",
+"circles",
+"circling",
+"waiting",
+"hold",
+"holding",
+"fuel",
+"turning",
+"around"
+]
+},
+{
+"id": "turns",
+"symbol": "arrow.turn.up.right",
+"phases": [
+"takeoff",
+"climb",
+"descent"
+],
+"title": "The plane is leaning a lot. Can it tip over?",
+"short": "No. Turns are gentle and well inside the limits.",
+"body": "A plane leans to turn, like a bicycle. Normal turns stay around 25 degrees, though the window view makes it look like more. The pilots and the automatic systems hold that angle precisely.",
+"keywords": [
+"lean",
+"leaning",
+"tilt",
+"tilting",
+"tip",
+"turn",
+"turning",
+"bank",
+"banking",
+"roll",
+"over",
+"side"
+]
+},
+{
+"id": "mist",
+"symbol": "humidity",
+"phases": [
+"ground",
+"takeoff",
+"descent"
+],
+"title": "White mist is coming out of the vents",
+"short": "It is water vapour, like breath on a cold day.",
+"body": "When cool, dry air from the vents meets warm, humid cabin air, tiny droplets form. It looks like smoke but has no smell and fades after a few minutes.",
+"keywords": [
+"mist",
+"smoke",
+"fog",
+"white",
+"vents",
+"vapor",
+"vapour",
+"steam",
+"smell"
+]
+},
+{
+"id": "ears",
+"symbol": "ear",
+"phases": [
+"climb",
+"descent"
+],
+"title": "My ears hurt or feel blocked",
+"short": "Swallow, yawn or sip water. It is only pressure.",
+"body": "Cabin pressure changes slowly during climb and descent. Swallowing or yawning lets your ears catch up. You can also pinch your nose, close your mouth and blow very gently. Start early in the descent, and avoid sleeping through it if your ears are sensitive.",
+"keywords": [
+"ear",
+"ears",
+"pain",
+"hurt",
+"blocked",
+"pop",
+"popping",
+"pressure",
+"deaf"
+]
+},
+{
+"id": "lights-off",
+"symbol": "moon",
+"phases": [
+"ground",
+"takeoff",
+"descent"
+],
+"title": "Why did the cabin lights go off?",
+"short": "So everyone's eyes are used to the light outside.",
+"body": "At night, crews dim the lights for takeoff and landing. It is a routine precaution, done on every night flight.",
+"keywords": [
+"light",
+"lights",
+"dark",
+"dim",
+"off",
+"night"
+]
+},
+{
+"id": "pilots",
+"symbol": "person.2",
+"phases": [],
+"title": "Can I trust the pilots?",
+"short": "There are at least two, and they are checked again and again.",
+"body": "Airline crews have at least two pilots, and each one can fly the plane alone. Throughout their career they return to simulators to practise rare problems and be examined. Controllers on the ground and dispatchers follow the flight too.",
+"keywords": [
+"pilot",
+"pilots",
+"trust",
+"trained",
+"training",
+"captain",
+"asleep",
+"sick",
+"heart",
+"experience"
+]
+},
+{
+"id": "crosswind",
+"symbol": "wind.circle",
+"phases": [],
+"title": "It is windy. Can we land safely?",
+"short": "Yes. Every plane has wind limits, and pilots respect them.",
+"body": "In a side wind the plane may point slightly away from the runway, then straighten just before touching down. You will feel some wobbling near the ground. If the wind is above the limit, pilots wait or go to another airport.",
+"keywords": [
+"wind",
+"windy",
+"crosswind",
+"gust",
+"gusts",
+"landing",
+"wobble",
+"sideways",
+"storm"
+]
+},
+{
+"id": "ocean",
+"symbol": "water.waves",
+"phases": [],
+"title": "What if something happens over the ocean?",
+"short": "A suitable airport is always part of the plan.",
+"body": "Long flights over water follow rules that keep the plane within reach of an airport, even on one engine. The route, the fuel and the alternatives are worked out before departure.",
+"keywords": [
+"ocean",
+"sea",
+"water",
+"atlantic",
+"pacific",
+"over",
+"middle",
+"nowhere",
+"land"
+]
+},
+{
+"id": "doors",
+"symbol": "door.left.hand.closed",
+"phases": [],
+"title": "Can someone open the door in flight?",
+"short": "No. The air pressure holds it shut.",
+"body": "At cruising altitude the cabin air pushes on the doors with a force of several tonnes, and they are shaped so that this pressure keeps them closed. Nobody is strong enough to open one.",
+"keywords": [
+"door",
+"doors",
+"open",
+"opened",
+"opening",
+"passenger",
+"exit"
+]
+},
+{
+"id": "air",
+"symbol": "aqi.low",
+"phases": [],
+"title": "Is there enough air in here?",
+"short": "Yes. The cabin air is renewed constantly.",
+"body": "Fresh air from outside is mixed in all the time, and the rest passes through fine filters. Feeling short of breath usually comes from breathing too fast. Breathe out longer than you breathe in and the feeling eases.",
+"keywords": [
+"air",
+"breathe",
+"breathing",
+"oxygen",
+"suffocate",
+"stuffy",
+"breath",
+"mask"
+]
+},
+{
+"id": "trapped",
+"symbol": "figure.seated.side",
+"phases": [],
+"title": "I feel trapped",
+"short": "The feeling is real, and it passes. You have more choices than it seems.",
+"body": "Your brain is asking for a way out, but there is no danger to escape. Open the air vent, loosen your collar, put both feet flat on the floor. When the belt sign is off, walk to the back and ask the crew for water. Tell them you are nervous: they help people like you every day.",
+"keywords": [
+"trapped",
+"claustrophobia",
+"claustrophobic",
+"stuck",
+"escape",
+"get",
+"out",
+"closed",
+"small",
+"space"
+]
+},
+{
+"id": "panic",
+"symbol": "heart",
+"phases": [],
+"title": "I think I am having a panic attack",
+"short": "It feels awful, it peaks, and it goes down by itself.",
+"body": "A panic attack is a false alarm. Your heart races, your hands tingle, you feel unreal. It usually peaks within minutes and then fades. Do not fight it: breathe out slowly, name five things you can see, and let the wave pass. If you have chest pain or feel this is something else, call the crew right away.",
+"keywords": [
+"panic",
+"attack",
+"heart",
+"racing",
+"faint",
+"fainting",
+"dizzy",
+"shaking",
+"tingling",
+"anxiety",
+"anxious",
+"scared",
+"afraid",
+"terrified"
+]
+},
+{
+"id": "seat",
+"symbol": "chair",
+"phases": [
+"ground"
+],
+"title": "Where is the smoothest seat?",
+"short": "Over the wings, near the middle of the plane.",
+"body": "The plane moves around its centre, so seats over the wings travel the least. The back feels the bumps the most. An aisle seat gives more freedom, a window seat gives your eyes a horizon.",
+"keywords": [
+"seat",
+"seats",
+"best",
+"smoothest",
+"where",
+"sit",
+"row",
+"back",
+"front",
+"aisle",
+"window"
+]
+},
+{
+"id": "delay",
+"symbol": "wrench.and.screwdriver",
+"phases": [
+"ground"
+],
+"title": "The flight is late for a technical check",
+"short": "That is safety working, not failing.",
+"body": "Planes carry several copies of every important system, and a strict list says what must work before leaving. When something on it needs attention, the plane waits. A delay means someone checked and took the time.",
+"keywords": [
+"delay",
+"delayed",
+"late",
+"technical",
+"check",
+"repair",
+"mechanic",
+"problem",
+"maintenance",
+"old"
+]
+},
+{
+"id": "crash",
+"symbol": "shield",
+"phases": [],
+"title": "Are we going to crash?",
+"short": "Your fear says so. Nothing about your flight does.",
+"body": "Fear feels like knowledge, but it is only an alarm in your body. Flying is one of the safest ways to travel, far safer than the drive to the airport. Planes, crews and controllers are all built around one idea: something can go wrong and everyone still gets home. Look at the crew: this is an ordinary working day for them.",
+"keywords": [
+"crash",
+"crashing",
+"die",
+"dying",
+"death",
+"dead",
+"kill",
+"survive",
+"accident",
+"accidents",
+"odds",
+"probability",
+"statistics",
+"safe",
+"explode"
+]
+},
+{
+"id": "comfort",
+"symbol": "hands.sparkles",
+"phases": [],
+"title": "Tell me it will be all right",
+"short": "I can't see the future, but I can stay with you now.",
+"body": "No one can promise anything about any day, on the ground or in the air. What is true is that thousands of flights like yours land today, and that this feeling will go down. Put both feet on the floor, let your shoulders drop, and breathe out slowly with me. You only have to do the next minute.",
+"keywords": [
+"promise",
+"okay",
+"alright",
+"fine",
+"help",
+"alone",
+"reassure",
+"please",
+"cry",
+"crying"
+]
+},
+{
+"id": "plane-type",
+"symbol": "airplane.circle",
+"phases": [
+"ground"
+],
+"title": "Is this type of plane safe?",
+"short": "If it flies passengers, it is approved, inspected and watched.",
+"body": "Every airliner must be approved by aviation authorities, and any problem found on one is looked for on all the others. When a doubt is serious, that type stays on the ground until it is solved. Age matters less than maintenance: parts are checked and replaced on a schedule all through a plane's life.",
+"keywords": [
+"type",
+"model",
+"boeing",
+"airbus",
+"max",
+"propeller",
+"small",
+"airline",
+"company",
+"cheap",
+"low",
+"cost",
+"brand"
+]
+},
+{
+"id": "smell",
+"symbol": "nose",
+"phases": [
+"ground",
+"takeoff"
+],
+"title": "There is a strange smell",
+"short": "Usually fuel on the ground, ovens or coffee in the air.",
+"body": "At the gate and while taxiing, exhaust from other planes can get into the cabin for a moment. In flight, galley ovens and coffee makers have their own smell. If it bothers you or does not fade, tell the crew: they want to know, and checking is their job.",
+"keywords": [
+"smell",
+"smells",
+"odor",
+"odour",
+"burning",
+"burnt",
+"fuel",
+"kerosene",
+"gas"
+]
+},
+{
+"id": "medicine",
+"symbol": "pills",
+"phases": [
+"ground"
+],
+"title": "Can I drink or take something to calm down?",
+"short": "Ask a doctor or pharmacist before the trip, and go easy on alcohol.",
+"body": "Some people are prescribed something for flying. Only a professional who knows you can say what suits you, and it is best tried at home first. Alcohol can feel calming, then makes sleep worse and anxiety stronger, and it must not be mixed with calming medicine. Water, food and slow breathing are always safe choices.",
+"keywords": [
+"drink",
+"alcohol",
+"wine",
+"beer",
+"pill",
+"pills",
+"medicine",
+"medication",
+"xanax",
+"sedative",
+"sleeping",
+"tablet",
+"drug"
+]
+},
+{
+"id": "relax",
+"symbol": "headphones",
+"phases": [
+"climb",
+"cruise"
+],
+"title": "How can I pass the time and relax?",
+"short": "Give your mind a small job, and your body some comfort.",
+"body": "Fear loves an empty mind. Pick a film you already know, count backwards from 300 by threes, or tell a neighbour about your trip. Loosen your shoes, stay warm, drink water, skip the coffee. Then check the time only once an hour.",
+"keywords": [
+"relax",
+"sleep",
+"sleeping",
+"bored",
+"time",
+"distract",
+"distraction",
+"music",
+"long",
+"hours",
+"calm"
+]
+}
+],
+"crew": [
+"chest",
+"heart attack",
+"stroke",
+"unconsciou",
+"allergic",
+"allergy",
+"bleeding",
+"seizure",
+"diabetic",
+"asthma",
+"suicid"
+]
+}
